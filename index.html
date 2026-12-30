@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Linsen Xu — Creative Portfolio (QUB AHRC DLA Application)</title>
+  <style>
+    :root {
+      --navy: #1b365d;
+      --ink: #1e242b;
+      --muted: #52606d;
+      --bg: #f8f9fb;
+      --card: #ffffff;
+      --border: #dde3ea;
+      --accent: #2c5aa0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 2.5rem 1.5rem 2.2rem;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.9rem;
+      letter-spacing: 0.01em;
+    }
+    header .sub {
+      margin: 0 0 0.8rem;
+      font-size: 1.05rem;
+      opacity: 0.92;
+      font-style: italic;
+    }
+    header .meta {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.88rem;
+      opacity: 0.85;
+    }
+    main {
+      padding: 2rem 1.5rem 3.5rem;
+    }
+    .intro {
+      background: #eef3f9;
+      border-left: 4px solid var(--navy);
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      font-size: 0.98rem;
+    }
+    section.work {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.6rem 1.75rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    .tag {
+      display: inline-block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: #eaf0f8;
+      padding: 0.2rem 0.55rem;
+      border-radius: 3px;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      margin: 0.1rem 0 0.35rem;
+      font-size: 1.35rem;
+      color: var(--navy);
+    }
+    .details {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    p { margin: 0.55rem 0 0.85rem; }
+    figure {
+      margin: 1rem 0;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      display: block;
+    }
+    figcaption {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+    }
+    .audio-box {
+      background: #f4f6f9;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.9rem 1rem;
+      margin: 1rem 0;
+    }
+    .audio-box strong {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.88rem;
+      margin-bottom: 0.45rem;
+      color: var(--navy);
+    }
+    audio { width: 100%; }
+    figure video { width: 100%; height: auto; display: block; background: #0f141a; border: 1px solid var(--border); border-radius: 4px; }
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      margin: 1rem 0;
+      background: #0f141a;
+    }
+    .video-wrap iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: 0;
+    }
+    .placeholder-video {
+      background: #fff8e6;
+      border: 1.5px dashed #c98a12;
+      border-radius: 5px;
+      padding: 1.2rem;
+      margin: 1rem 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.9rem;
+      color: #6b4500;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 680px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    footer {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+      padding: 1.5rem 1rem 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Linsen Xu — Creative Portfolio</h1>
+      <p class="sub">The Conductor's Space: Bimanual Gesture, Live Spatial Composition and Performance Practice</p>
+      <div class="meta">
+        Queen's University Belfast · AHRC Doctoral Landscape Award Application (Music: Musical Performance)<br />
+        M.Phil. Candidate in Music and Media Technologies, Trinity College Dublin · xul3@tcd.ie
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <strong>Note for Assessors:</strong> All audio, video, and visual documentation referenced in my research proposal is embedded directly on this single self-contained page so that no external navigation is required. Headphones are recommended for Item 1 (binaural spatial rendering).
+    </div>
+
+    <!-- ITEM 1 -->
+    <section class="work">
+      <span class="tag">1 · Spatial Conducting Software Prototype v2 (Dec 2026)</span>
+      <h2><em>The Conductor's Space</em> — Bimanual Conducting to 3rd-Order Ambisonics</h2>
+      <div class="details">Max 9 (gen~, JavaScript, Node for Max; no external packages) · Two-hand sensor model, currently driven by simulated movement data · Trinity College Dublin</div>
+      <p>
+        This self-contained two-hand software prototype—currently driven by simulated movement data—demonstrates the gesture mapping, spatial composition model, and evaluation conditions of my doctoral proposal. The baton hand controls accent, dynamics, vowel brightness, and fermata phrase release, while the free hand sculpts directional trajectory, elevation, and perceived spatial width/diffuse spread. An original 20-bar D-minor study for four formant-synthesised choir voices and four FM electronic partials moves through three spatial textures (intimate frontal point → two-choir spatial dialogue &amp; stretto → enveloping vertical field → coda with fermata cut-off), encoded to 16-channel 3rd-order Ambisonics (ambiX) and rendered binaurally for headphones alongside simultaneous 16-channel ambiX and trajectory CSV capture for loudspeaker arrays such as SARC's Sonic Lab.
+      </p>
+      <div class="audio-box">
+        <strong>Condition A · Gesture-Steered Spatialisation (72 s Binaural Render — Use Headphones)</strong>
+        <audio controls preload="metadata">
+          <source src="assets/gesture_binaural.m4a" type="audio/mp4" />
+          Your browser does not support HTML5 audio.
+        </audio>
+      </div>
+      <div class="grid-2">
+        <div class="audio-box">
+          <strong>Condition B · Static Control (Same 77-Beat Performance)</strong>
+          <audio controls preload="metadata">
+            <source src="assets/static_binaural.m4a" type="audio/mp4" />
+            Your browser does not support HTML5 audio.
+          </audio>
+        </div>
+        <div class="audio-box">
+          <strong>Condition C · Pre-Programmed Control (Fixed Keyframes)</strong>
+          <audio controls preload="metadata">
+            <source src="assets/preprog_binaural.m4a" type="audio/mp4" />
+            Your browser does not support HTML5 audio.
+          </audio>
+        </div>
+      </div>
+      <div class="grid-2">
+        <figure>
+          <img src="assets/interface_dialogue.png" alt="The Conductor's Space Max Interface — Spatial Dialogue Texture" />
+          <figcaption>Section II (Dialogue): Choir I (S, A) and Choir II (T, B) answer across an axis steered by the free hand.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/interface_vertical_field.png" alt="The Conductor's Space Max Interface — Enveloping Vertical Field" />
+          <figcaption>Section III (Vertical Field): Free hand rises and opens; voices stack vertically while the electronic layer rotates overhead.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ITEM 2 -->
+    <section class="work">
+      <span class="tag">2 · Conducting Practice</span>
+      <h2>Conducting in Rehearsal and Performance</h2>
+      <div class="details">Three excerpts, about three minutes in total · Conductor: Linsen Xu</div>
+      <p>
+        This project starts from the two-handed practice of the podium. The baton hand carries pulse and energy, while the free hand shapes phrasing, balance, and colour. The first excerpt is filmed from the side, so both hands can be followed throughout; the other two show the same practice in performance.
+      </p>
+      <figure>
+        <video controls preload="metadata" playsinline poster="assets/poster_rehearsal.jpg">
+          <source src="assets/conducting_rehearsal.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+        <figcaption>Rondo Chamber Choir, Xinghai Conservatory of Music, rehearsing <em>Chengnan Songbie</em> (《城南送别》). Conducted without a baton, during my time as assistant conductor (2022–2024). Excerpt, 1 min 18 s.</figcaption>
+      </figure>
+      <div class="grid-2">
+        <figure>
+          <video controls preload="metadata" playsinline poster="assets/poster_orchestra.jpg">
+            <source src="assets/conducting_orchestra.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+          <figcaption><em>Astronomia</em>, for Chinese and Western instruments. Orchestra of the Culture and Arts Centre, GDUFS South China Business College, Youth Gala (青春晚会), 2020. Live sound, excerpt, 1 min 14 s.</figcaption>
+        </figure>
+        <figure>
+          <video controls preload="metadata" playsinline poster="assets/poster_choir.jpg">
+            <source src="assets/conducting_choir_2021.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+          <figcaption><em>I Love You, China</em> (《我爱你中国》), with baton. Choir of the Culture and Arts Centre, GDUFS South China Business College, New Students' Welcome Gala, 2021. Opening, 20 s.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ITEM 3 -->
+    <section class="work">
+      <span class="tag">3 · Original Composition (2023)</span>
+      <h2><em>Street Noise</em> (《街喧》) — Original Instrumental Work</h2>
+      <div class="details">Bamboo flute, pipa, guzheng, strings, traditional percussion, and electronic MIDI · QQ Music, 2023, as Tencent-exclusive musician (released under artist name Lin Suhao)</div>
+      <p>
+        Composed during the 2023 Spring Festival in Hanzhong, Shaanxi, <em>Street Noise</em> explores foreground, midground, and background sonic layering to evoke a bustling night street scene—pairing melodic bamboo flute lines with dense contrapuntal pipa motifs, intentional ensemble micro-asynchrony, and an abrupt structural cut-off reflecting the sudden transition from reunion back to solitary student life. Because its commercial release on QQ Music is region-restricted outside Mainland China, the full master recording is embedded directly below.
+      </p>
+      <div class="audio-box">
+        <strong>Full Audio Track — <em>Street Noise</em> (《街喧》)</strong>
+        <audio controls preload="metadata">
+          <source src="assets/street_noise.m4a" type="audio/mp4" />
+          Your browser does not support HTML5 audio.
+        </audio>
+      </div>
+    </section>
+
+    <!-- ITEM 4 -->
+    <section class="work">
+      <span class="tag">4 · M.Phil. Interactive Audio-Visual &amp; Generative Works (Nov–Dec 2026)</span>
+      <h2>PRISM, KINETIC &amp; AURA (Max/MSP/Jitter)</h2>
+      <div class="details">Developed during M.Phil. in Music and Media Technologies, Trinity College Dublin</div>
+      <p>
+        These three real-time Max/MSP/Jitter performance systems demonstrate my current compositional and technical fluency in mapping live movement and acoustic features to musical behaviour: <strong>PRISM</strong> maps live spectral brightness, pitch, and transients to 3D OpenGL visual forms (demonstrated with an orchestral excerpt from <em>Changsheng Dian</em>); <strong>KINETIC</strong> turns webcam body motion and spatial position into dynamic tempo, modal melodies, FM timbre, and stereo panning; and <strong>AURA</strong> responds to live keyboard velocity and register with probabilistic drums and harmony.
+      </p>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/u_jf6UeV5Ik" title="PRISM and KINETIC Demo Video" allowfullscreen></iframe>
+      </div>
+      <div class="grid-2">
+        <figure>
+          <img src="assets/prism_interface.png" alt="PRISM Max/MSP Interface" />
+          <figcaption>PRISM: Real-time audio-reactive 3D visualiser.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/kinetic_interface.png" alt="KINETIC Max/MSP Interface" />
+          <figcaption>KINETIC: Motion-driven generative music system.</figcaption>
+        </figure>
+      </div>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/hIiYg0NwdhQ" title="AURA Demo Video" allowfullscreen></iframe>
+      </div>
+      <figure>
+        <img src="assets/aura_interface.png" alt="AURA Max/MSP Interface" />
+        <figcaption>AURA: Probabilistic live keyboard improvisation system.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    Linsen Xu · M.Phil. Music and Media Technologies, Trinity College Dublin · xul3@tcd.ie
+  </footer>
+</body>
+</html>
